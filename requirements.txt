@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+selenium
+motor
+beanie
+python-dotenv

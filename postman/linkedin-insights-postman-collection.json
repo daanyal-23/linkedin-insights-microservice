@@ -1,0 +1,35 @@
+{
+	"info": {
+		"_postman_id": "1890967d-57c1-4cac-8057-52837c70c9f4",
+		"name": "LinkedIn Insights Microservice",
+		"description": "APIs for scraping and fetching LinkedIn page insights",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41473943"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get Page Details",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get Page Posts",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
